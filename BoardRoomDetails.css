@@ -1,0 +1,85 @@
+.container {
+  padding: 20px;
+}
+
+.room-detail {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.room-images {
+  flex: 1;
+  min-width: 300px;
+}
+
+.main-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.image-thumbnails {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.thumbnail {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+  border-radius: 4px;
+}
+
+.thumbnail.active {
+  border-color: #007bff;
+}
+
+.room-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.price {
+  font-size: 1.2rem;
+  color: #007bff;
+}
+
+.amenities ul {
+  padding-left: 20px;
+}
+
+.booking-section {
+  margin-top: 20px;
+}
+
+.slots-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.slot {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.slot.available {
+  background-color: #e0f7fa;
+}
+
+.slot.booked {
+  background-color: #f8d7da;
+  cursor: not-allowed;
+}
+
+.slot.selected {
+  border: 2px solid #007bff;
+  background-color: #cce5ff;
+}
